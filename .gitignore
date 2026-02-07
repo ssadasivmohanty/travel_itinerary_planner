@@ -1,0 +1,4 @@
+.env
+/myenv
+rough.py
+__pycache__/
